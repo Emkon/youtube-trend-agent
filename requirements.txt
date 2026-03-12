@@ -1,0 +1,29 @@
+# ── YouTube Data API ──────────────────────────
+google-api-python-client==2.118.0
+google-auth==2.29.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# ── Google Sheets ─────────────────────────────
+gspread==6.1.2
+
+# ── Data Processing ───────────────────────────
+pandas==2.2.2
+numpy==1.26.4
+
+# ── Visualization ─────────────────────────────
+matplotlib==3.8.4
+seaborn==0.13.2
+Pillow==10.3.0
+
+# ── PDF Generation ────────────────────────────
+fpdf2==2.7.9
+
+# ── PowerPoint Generation ─────────────────────
+python-pptx==0.6.23
+
+# ── Configuration ─────────────────────────────
+python-dotenv==1.0.1
+
+# ── Utilities ─────────────────────────────────
+requests==2.31.0
